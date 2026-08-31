@@ -20,6 +20,7 @@ logging.basicConfig(level=settings.log_level)
 app = FastAPI(
     title=settings.app_name,
     version="0.1.0",
+    description="Immigration information retrieval and analysis API",
 )
 
 app.include_router(health.router)
